@@ -1,5 +1,29 @@
 [
   {
+    "id": "evt-rel-rpcs3-v0.0.44",
+    "slug": "rpcs3",
+    "projectName": "RPCS3",
+    "type": "new-release",
+    "titlePt": "Nova release v0.0.44 em RPCS3",
+    "titleEn": "New release v0.0.44 for RPCS3",
+    "detailPt": "Versão v0.0.44 publicada no repositório oficial.",
+    "detailEn": "Version v0.0.44 published on the official repository.",
+    "timestamp": "2026-11-30T21:59:35.000Z",
+    "url": "https://github.com/RPCS3/rpcs3/releases/tag/v0.0.44"
+  },
+  {
+    "id": "evt-rel-sotc-pc-v0.79",
+    "slug": "sotc-pc",
+    "projectName": "ShadowOfTheColossus-PC",
+    "type": "new-release",
+    "titlePt": "Nova release v0.79 em ShadowOfTheColossus-PC",
+    "titleEn": "New release v0.79 for ShadowOfTheColossus-PC",
+    "detailPt": "Versão v0.79 publicada no repositório oficial.",
+    "detailEn": "Version v0.79 published on the official repository.",
+    "timestamp": "2026-11-30T23:14:03.000Z",
+    "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.79"
+  },
+  {
     "id": "evt-rel-sotc-pc-v0.78",
     "slug": "sotc-pc",
     "projectName": "ShadowOfTheColossus-PC",
@@ -694,29 +718,5 @@
     "detailEn": "Version v0.60.4 published on the official repository.",
     "timestamp": "2026-10-21T00:56:25.000Z",
     "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.60.4"
-  },
-  {
-    "id": "evt-rel-sotc-pc-v0.60.3",
-    "slug": "sotc-pc",
-    "projectName": "ShadowOfTheColossus-PC",
-    "type": "new-release",
-    "titlePt": "Nova release v0.60.3 em ShadowOfTheColossus-PC",
-    "titleEn": "New release v0.60.3 for ShadowOfTheColossus-PC",
-    "detailPt": "Versão v0.60.3 publicada no repositório oficial.",
-    "detailEn": "Version v0.60.3 published on the official repository.",
-    "timestamp": "2026-10-20T19:09:25.000Z",
-    "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.60.3"
-  },
-  {
-    "id": "evt-rel-sotc-pc-v0.60.1",
-    "slug": "sotc-pc",
-    "projectName": "ShadowOfTheColossus-PC",
-    "type": "new-release",
-    "titlePt": "Nova release v0.60.1 em ShadowOfTheColossus-PC",
-    "titleEn": "New release v0.60.1 for ShadowOfTheColossus-PC",
-    "detailPt": "Versão v0.60.1 publicada no repositório oficial.",
-    "detailEn": "Version v0.60.1 published on the official repository.",
-    "timestamp": "2026-10-20T16:21:46.000Z",
-    "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.60.1"
   }
 ]
