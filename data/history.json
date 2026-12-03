@@ -1,5 +1,17 @@
 [
   {
+    "id": "evt-rel-sotc-pc-oussama268-v0.79-opt18",
+    "slug": "sotc-pc-oussama268",
+    "projectName": "ShadowOfTheColossus-PC (Oussama268)",
+    "type": "new-release",
+    "titlePt": "Nova release v0.79-opt18 em ShadowOfTheColossus-PC (Oussama268)",
+    "titleEn": "New release v0.79-opt18 for ShadowOfTheColossus-PC (Oussama268)",
+    "detailPt": "Versão v0.79-opt18 publicada no repositório oficial.",
+    "detailEn": "Version v0.79-opt18 published on the official repository.",
+    "timestamp": "2026-12-03T04:49:22.000Z",
+    "url": "https://github.com/Oussama268/ShadowOfTheColossus-PC/releases/tag/v0.79-opt18"
+  },
+  {
     "id": "evt-rel-rpcs3-v0.0.44",
     "slug": "rpcs3",
     "projectName": "RPCS3",
@@ -706,17 +718,5 @@
     "detailEn": "Version windows-v1.9.4 published on the official repository.",
     "timestamp": "2026-10-21T20:57:53.000Z",
     "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.4"
-  },
-  {
-    "id": "evt-rel-sotc-pc-v0.60.4",
-    "slug": "sotc-pc",
-    "projectName": "ShadowOfTheColossus-PC",
-    "type": "new-release",
-    "titlePt": "Nova release v0.60.4 em ShadowOfTheColossus-PC",
-    "titleEn": "New release v0.60.4 for ShadowOfTheColossus-PC",
-    "detailPt": "Versão v0.60.4 publicada no repositório oficial.",
-    "detailEn": "Version v0.60.4 published on the official repository.",
-    "timestamp": "2026-10-21T00:56:25.000Z",
-    "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.60.4"
   }
 ]
