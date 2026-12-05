@@ -1,10 +1,10 @@
 {
-  "lastUpdatedAt": "2026-12-05T07:21:57.969Z",
+  "lastUpdatedAt": "2026-12-05T20:17:27.544Z",
   "projects": {
     "gow3-pc": {
-      "stars": 5118,
-      "forks": 311,
-      "openIssues": 200,
+      "stars": 5123,
+      "forks": 312,
+      "openIssues": 201,
       "language": "C++",
       "lastCommitAt": "2026-12-01T02:49:06.000Z",
       "latestRelease": {
@@ -12,11 +12,11 @@
         "publishedAt": "2026-11-16T02:41:14.000Z",
         "url": "https://github.com/FelipePrado0/SpartanPort/releases/tag/windows-v3.2.1"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"2578e29e3b2fa263971d61224b46c395935e50b44e1439b4520667446bbc316a\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"4b3dff17620c38bf6ee73fdddaf87e8e62948d972226bafcab5ea21fd5de64e1\""
     },
     "sotc-pc": {
-      "stars": 2148,
+      "stars": 2150,
       "forks": 119,
       "openIssues": 127,
       "language": "C++",
@@ -26,13 +26,13 @@
         "publishedAt": "2026-12-03T17:20:09.000Z",
         "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.79.1"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"8898a371d62fbc878798bb71a0017cbfd45c08ad8ae3eae9a5337d8748e670a3\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"d919f3496b1c94c832149cde07b778d474e74d4f88e2e81015e51b99386b25b3\""
     },
     "sotc-pc-oussama268": {
       "stars": 308,
       "forks": 10,
-      "openIssues": 32,
+      "openIssues": 33,
       "language": "C++",
       "lastCommitAt": "2026-12-03T04:49:21.000Z",
       "latestRelease": {
@@ -40,12 +40,12 @@
         "publishedAt": "2026-12-03T04:49:22.000Z",
         "url": "https://github.com/Oussama268/ShadowOfTheColossus-PC/releases/tag/v0.79-opt18"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"5cd13d75510822def3178f00fbb1a24524ed714952c11a7070636a5d2862deab\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"9aa7b28e5c0e57ef3a102da4e2bf4560dda78155a22bf0674e493f63bb48dcb1\""
     },
     "bloodborne-pc-deadinside28": {
-      "stars": 4267,
-      "forks": 1213,
+      "stars": 4269,
+      "forks": 1219,
       "openIssues": 132,
       "language": "C++",
       "lastCommitAt": "2026-10-28T23:56:07.000Z",
@@ -54,26 +54,26 @@
         "publishedAt": "2026-10-28T23:58:29.000Z",
         "url": "https://github.com/deadinside28/bloodborne_pc/releases/tag/0.7"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"5993df30f6fec7a2f484e2cc312fdd1d01184c60954455f442399117d5ac153b\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"8050119d14bb94f95120f20ae6e177949ea5e013dfba3d219a8a02eaadaea333\""
     },
     "bloodborne-pc-supermedo": {
-      "stars": 5848,
-      "forks": 347,
-      "openIssues": 61,
+      "stars": 5853,
+      "forks": 349,
+      "openIssues": 62,
       "language": "C++",
-      "lastCommitAt": "2026-11-14T21:58:22.000Z",
+      "lastCommitAt": "2026-12-05T14:38:07.000Z",
       "latestRelease": {
-        "tag": "windows-v1.9.8.6",
-        "publishedAt": "2026-11-13T01:38:33.000Z",
-        "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.8.6"
+        "tag": "windows-v1.9.8.7",
+        "publishedAt": "2026-12-05T14:38:33.000Z",
+        "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.8.7"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"fa477059b9fc9089465c69f30cb70ff67b3c6ff8d43c636e711026a9f94fdf04\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"c6e704d51fd632a8789c011f91b8bb2b550712e0db161d000e9326ebe222eb04\""
     },
     "ship-of-harkinian": {
       "stars": 6216,
-      "forks": 1046,
+      "forks": 1047,
       "openIssues": 447,
       "language": "C",
       "lastCommitAt": "2026-12-04T15:16:21.000Z",
@@ -83,12 +83,12 @@
         "url": "https://github.com/HarbourMasters/Shipwright/releases/tag/9.3.1"
       },
       "decompProgress": 100,
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"82b88bc572033bfc267ba31d7aa58727db3f7207211e5219d73f34bfceac6f40\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"0206e6eb0e6786da19548001c7af98d87da6572b5a388f7dda0a52a7d6ade9d4\""
     },
     "2ship2harkinian": {
-      "stars": 2554,
-      "forks": 325,
+      "stars": 2556,
+      "forks": 326,
       "openIssues": 195,
       "language": "C",
       "lastCommitAt": "2026-12-01T23:43:46.000Z",
@@ -97,11 +97,11 @@
         "publishedAt": "2026-08-25T17:54:43.000Z",
         "url": "https://github.com/2ship2harkinian/2ship2harkinian/releases/tag/5.0.1"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"ad60a65d5daf36eeaa6455cee9ea8fa1a2fb377e04020ac0f878140c665ccfcc\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"ed378a22903b3b3b90574f9039ba59e0046b56571bd7cc4837dbd9020c12189f\""
     },
     "zelda64recomp": {
-      "stars": 7794,
+      "stars": 7796,
       "forks": 364,
       "openIssues": 146,
       "language": "C",
@@ -111,13 +111,13 @@
         "publishedAt": "2025-08-27T00:58:35.000Z",
         "url": "https://github.com/Zelda64Recomp/Zelda64Recomp/releases/tag/v1.2.2"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"8259022ee2829ac6e209b175bb01c1f5d029c25383cb789484421c33f529c508\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"c151dbdc404fb896d328fc0012369cab60533c01d75f618368d360dee34251cd\""
     },
     "unleashed-recompiled": {
-      "stars": 5455,
+      "stars": 5458,
       "forks": 442,
-      "openIssues": 234,
+      "openIssues": 233,
       "language": "C++",
       "lastCommitAt": "2026-11-28T12:01:17.000Z",
       "latestRelease": {
@@ -125,8 +125,8 @@
         "publishedAt": "2025-04-03T22:04:45.000Z",
         "url": "https://github.com/hedge-dev/UnleashedRecomp/releases/tag/v1.0.3"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"d0376c16b571773bc93b1336e609f06f62962d91793c7a897c1880c01be5a4aa\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"94444d06a493fbc9838e5e1434329f8cca721d6518b44608cf146fc6d882f803\""
     },
     "banjo-recompiled": {
       "stars": 2164,
@@ -139,12 +139,12 @@
         "publishedAt": "2026-07-31T19:43:17.000Z",
         "url": "https://github.com/BanjoRecomp/BanjoRecomp/releases/tag/v1.0.2"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"04dc3fce55a8287dced5475f9204c46043e0c5d4029cf1dadbc8e59d7103a1ea\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"279421569aa6f0ec820d75022ceaada9919223eac83064ab41b2ced8cf6d834e\""
     },
     "starship": {
       "stars": 2164,
-      "forks": 161,
+      "forks": 162,
       "openIssues": 62,
       "language": "C",
       "lastCommitAt": "2026-09-15T21:17:12.000Z",
@@ -153,8 +153,8 @@
         "publishedAt": "2025-05-25T03:43:32.000Z",
         "url": "https://github.com/HarbourMasters/Starship/releases/tag/v2.0.0"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"adae6fc07e76a709b2bd8ac0b700fae9ba4a2223451e5bb94031921050fb9e84\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"1a40665838e7322f7c7988a45610f213c46c985104a1e2e8c60f4a1a892a0f49\""
     },
     "spaghettikart": {
       "stars": 2523,
@@ -167,11 +167,11 @@
         "publishedAt": "2026-02-25T02:26:04.000Z",
         "url": "https://github.com/HarbourMasters/SpaghettiKart/releases/tag/1.0.0"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"a3e4666b11a3673ad683f976214d1bc1d3914c372aa1a9fca2078ab3a3c55536\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"e53f50a8f04a2b77ca8972baee4cc5b74bc7128df007db8615a5035f56e3e46e\""
     },
     "opengoal-jak": {
-      "stars": 3681,
+      "stars": 3683,
       "forks": 271,
       "openIssues": 202,
       "language": "Common Lisp",
@@ -182,8 +182,8 @@
         "url": "https://github.com/open-goal/jak-project/releases/tag/v0.3.9"
       },
       "decompProgress": 96.4,
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"839b3bc9a76d2fb38b19c5a9557824ec2d0eabf9a9f25df80fdd143ee6965a54\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"b73a8d4e2c2e00deda0a9aee9c98f295aa42cd97077482a54e28894e97797f1b\""
     },
     "perfect-dark-pc": {
       "stars": 2129,
@@ -196,12 +196,12 @@
         "publishedAt": "2024-05-14T09:41:23.000Z",
         "url": "https://github.com/perfect-dark-pc-port/perfect_dark/releases/tag/ci-dev-build"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"38d1ae1da5f31daeaa73b5c11a00d8e89871a5bbda2952b351f1d77f1c2cb4f8\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"cbbc55ea2ed65cf7ecba488890f5e16ab8539ff1e754a1b602ddb6763398ea55\""
     },
     "sm64-decomp": {
-      "stars": 8996,
-      "forks": 1706,
+      "stars": 8997,
+      "forks": 1707,
       "openIssues": 29,
       "language": "C",
       "lastCommitAt": "2024-02-04T10:26:16.000Z",
@@ -211,19 +211,19 @@
         "url": "https://github.com/n64decomp/sm64/releases/tag/irix2"
       },
       "decompProgress": 100,
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"4e5c0dfe7dfa8183dcd168a165cda68a7256be7dcf18d3894e00e9c2931f9637\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"a96065c2247a443a03abc360cf623b004c8669af226b6909c77d419dfbe1765b\""
     },
     "zeldaret-oot": {
-      "stars": 5820,
-      "forks": 734,
+      "stars": 5821,
+      "forks": 735,
       "openIssues": 65,
       "language": "C",
       "lastCommitAt": "2026-11-30T06:23:41.000Z",
       "latestRelease": null,
       "decompProgress": 100,
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"68b671448ad1812a65f242f2d4af0f2e7d087d97f657b4f47473ffd2fe5aabee\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"961c6f33bc7dfa7a0fcb1137140268c61291030b5e4fde177490e92e221d28a6\""
     },
     "zeldaret-tp": {
       "stars": 2156,
@@ -233,11 +233,11 @@
       "lastCommitAt": "2026-06-23T19:52:55.000Z",
       "latestRelease": null,
       "decompProgress": 78.5,
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"2b179592f6bb5214e7ec8122786dbd388bfed521638dee85741f48b5778b96cb\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"1cb1c6a0fb0900f7621d1479a0100188d0326bbe17beafd13c7bb47b8a0e4951\""
     },
     "zelda3-snes": {
-      "stars": 5047,
+      "stars": 5050,
       "forks": 483,
       "openIssues": 93,
       "language": "C",
@@ -248,22 +248,22 @@
         "url": "https://github.com/snesrev/zelda3/releases/tag/v0.3"
       },
       "decompProgress": 100,
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"718ec6a42e48135cad0002e22a57ac49591465410c6231a2b442e7cf842faf26\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"1fef3e728210447ec664c6032067c25ee18e5e6fb15dd28bde393465caf6aed3\""
     },
     "sonic-3-air": {
-      "stars": 698,
+      "stars": 700,
       "forks": 188,
       "openIssues": 10,
       "language": "C++",
-      "lastCommitAt": "2026-12-02T18:06:12.000Z",
+      "lastCommitAt": "2026-12-05T10:29:55.000Z",
       "latestRelease": {
         "tag": "v26.03.28.0-stable",
         "publishedAt": "2026-03-28T15:37:07.000Z",
         "url": "https://github.com/Eukaryot/sonic3air/releases/tag/v26.03.28.0-stable"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"55eac11c4fde97e6f425f919ed4d150b2b3c0989a32052cb11d7f5aaacc659db\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"c69e42e14f782ed78880bd8c51d1bf73d58a5ca62dd9f28f85b679dfebb713df\""
     },
     "redriver2": {
       "stars": 1481,
@@ -277,8 +277,8 @@
         "url": "https://github.com/OpenDriver2/REDRIVER2/releases/tag/7.4-rc2"
       },
       "decompProgress": 92,
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"d75ebbb2011c2bbda240f69dadbb4b2d1f3e27e752cef2a19ec14dee1023201a\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"233e2e79705e457d38aa7876911bcac98649f2e2f8dccecd3c92fd323cabd2c6\""
     },
     "psydoom": {
       "stars": 559,
@@ -292,11 +292,11 @@
         "url": "https://github.com/BodbDearg/PsyDoom/releases/tag/releases/1.1.1"
       },
       "decompProgress": 100,
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"4266fa000d88f3ed75b34c3e30b3ede215040c88e3fb4a08a180357e42a17df4\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"1c3d4ea0a84fde5d6444f0add9ed77fa420b59f538ca1adcb5facc940be1a05c\""
     },
     "lego-island-decomp": {
-      "stars": 3506,
+      "stars": 3507,
       "forks": 148,
       "openIssues": 4,
       "language": "C++",
@@ -307,12 +307,12 @@
         "url": "https://github.com/isledecomp/isle/releases/tag/continuous"
       },
       "decompProgress": 100,
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"c181ec93184c003d5c08b4293130a8bc617d1456f6ae619cbead0bc23e9e6975\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"c36c463d0765f7d2cce89f69a2b637a64ea0e64c3e8096577849fd8bff54d181\""
     },
     "openmw": {
-      "stars": 6813,
-      "forks": 1194,
+      "stars": 6816,
+      "forks": 1196,
       "openIssues": 0,
       "language": "C++",
       "lastCommitAt": "2026-12-04T10:27:06.000Z",
@@ -321,41 +321,41 @@
         "publishedAt": "2026-06-19T19:58:46.000Z",
         "url": "https://github.com/OpenMW/openmw/releases/tag/openmw-0.51.0"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"67600234c526f725bf213bfdd6ed7d85575d6e2e2ad3fc1a62b436b7cee65839\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"f33ba59666075793e3778a57a4f1256bb59f066b35ec9342b531c8cb2d4219c8\""
     },
     "shadps4": {
       "stars": 34456,
-      "forks": 2949,
-      "openIssues": 344,
+      "forks": 2953,
+      "openIssues": 340,
       "language": "C++",
-      "lastCommitAt": "2026-12-05T07:20:11.000Z",
+      "lastCommitAt": "2026-12-05T18:00:41.000Z",
       "latestRelease": {
         "tag": "v.0.21.0",
         "publishedAt": "2026-10-30T13:38:45.000Z",
         "url": "https://github.com/shadps4-emu/shadPS4/releases/tag/v.0.21.0"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"452318da4d0a3d762caaf21b7d551948b64d11648dd296ce90c1bd3876fc1bc9\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"ad6b9455e8a2cb1fbff1abf3588f0ef214539704be103d4286b06a4ce4c11c49\""
     },
     "rpcs3": {
-      "stars": 20570,
-      "forks": 2617,
-      "openIssues": 1078,
+      "stars": 20574,
+      "forks": 2619,
+      "openIssues": 1073,
       "language": "C++",
-      "lastCommitAt": "2026-12-04T15:09:13.000Z",
+      "lastCommitAt": "2026-12-05T15:44:02.000Z",
       "latestRelease": {
         "tag": "v0.0.44",
         "publishedAt": "2026-11-30T21:59:35.000Z",
         "url": "https://github.com/RPCS3/rpcs3/releases/tag/v0.0.44"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"8af37ec3d9d1749a90a265d54611b2f7b3937d1149ffb13913f37b1be1fc1a20\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"0af81891cccad3d7e57c1fe9e58be5382f8d28bab6e09286f021b9396a56ad57\""
     },
     "dolphin-emu": {
       "stars": 15930,
-      "forks": 3428,
-      "openIssues": 503,
+      "forks": 3430,
+      "openIssues": 505,
       "language": "C++",
       "lastCommitAt": "2026-12-05T01:20:45.000Z",
       "latestRelease": {
@@ -363,8 +363,8 @@
         "publishedAt": "2026-09-15T12:00:00.000Z",
         "url": "https://github.com/dolphin-emu/dolphin/releases"
       },
-      "fetchedAt": "2026-12-05T07:21:57.969Z",
-      "etag": "W/\"d5a3ae456e26e4ac8ee2541cae59ec9c9e77283ee6370da9e19c871ed9cc7013\""
+      "fetchedAt": "2026-12-05T20:17:27.544Z",
+      "etag": "W/\"7e6fe8be0fd68937bb36fc870d048a3b617205d2f7adbed971c70efa700fff47\""
     }
   }
 }
