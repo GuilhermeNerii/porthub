@@ -1,5 +1,17 @@
 [
   {
+    "id": "evt-rel-bloodborne-pc-supermedo-windows-v1.9.8.9",
+    "slug": "bloodborne-pc-supermedo",
+    "projectName": "Bloodborne for Windows (Supermedo)",
+    "type": "new-release",
+    "titlePt": "Nova release windows-v1.9.8.9 em Bloodborne for Windows (Supermedo)",
+    "titleEn": "New release windows-v1.9.8.9 for Bloodborne for Windows (Supermedo)",
+    "detailPt": "Versão windows-v1.9.8.9 publicada no repositório oficial.",
+    "detailEn": "Version windows-v1.9.8.9 published on the official repository.",
+    "timestamp": "2026-12-08T01:13:24.000Z",
+    "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.8.9"
+  },
+  {
     "id": "evt-rel-ship-of-harkinian-9.3.2",
     "slug": "ship-of-harkinian",
     "projectName": "Ship of Harkinian",
@@ -706,17 +718,5 @@
     "detailEn": "Version v0.60.6-opt11 published on the official repository.",
     "timestamp": "2026-10-24T09:42:06.000Z",
     "url": "https://github.com/Oussama268/ShadowOfTheColossus-PC/releases/tag/v0.60.6-opt11"
-  },
-  {
-    "id": "evt-stars-gow3-pc-4k",
-    "slug": "gow3-pc",
-    "projectName": "God of War III Remastered for PC",
-    "type": "star-milestone",
-    "titlePt": "God of War III Remastered for PC ultrapassou 4.000 estrelas no GitHub",
-    "titleEn": "God of War III Remastered for PC surpassed 4,000 stars on GitHub",
-    "detailPt": "O projeto atingiu 4.004 estrelas.",
-    "detailEn": "The project reached 4,004 stars.",
-    "timestamp": "2026-10-23T21:18:26.114Z",
-    "url": "https://github.com/FelipePrado0/gow3_pc"
   }
 ]
