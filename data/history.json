@@ -1,5 +1,41 @@
 [
   {
+    "id": "evt-stars-sm64-decomp-9k",
+    "slug": "sm64-decomp",
+    "projectName": "Super Mario 64 Decompilation",
+    "type": "star-milestone",
+    "titlePt": "Super Mario 64 Decompilation ultrapassou 9.000 estrelas no GitHub",
+    "titleEn": "Super Mario 64 Decompilation surpassed 9,000 stars on GitHub",
+    "detailPt": "O projeto atingiu 9.002 estrelas.",
+    "detailEn": "The project reached 9,002 stars.",
+    "timestamp": "2026-12-08T18:03:25.397Z",
+    "url": "https://github.com/n64decomp/sm64"
+  },
+  {
+    "id": "evt-rel-bloodborne-pc-supermedo-windows-v1.9.9",
+    "slug": "bloodborne-pc-supermedo",
+    "projectName": "Bloodborne for Windows (Supermedo)",
+    "type": "new-release",
+    "titlePt": "Nova release windows-v1.9.9 em Bloodborne for Windows (Supermedo)",
+    "titleEn": "New release windows-v1.9.9 for Bloodborne for Windows (Supermedo)",
+    "detailPt": "Versão windows-v1.9.9 publicada no repositório oficial.",
+    "detailEn": "Version windows-v1.9.9 published on the official repository.",
+    "timestamp": "2026-12-08T11:04:06.000Z",
+    "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.9"
+  },
+  {
+    "id": "evt-rel-sotc-pc-oussama268-v0.79.1-opt19",
+    "slug": "sotc-pc-oussama268",
+    "projectName": "ShadowOfTheColossus-PC (Oussama268)",
+    "type": "new-release",
+    "titlePt": "Nova release v0.79.1-opt19 em ShadowOfTheColossus-PC (Oussama268)",
+    "titleEn": "New release v0.79.1-opt19 for ShadowOfTheColossus-PC (Oussama268)",
+    "detailPt": "Versão v0.79.1-opt19 publicada no repositório oficial.",
+    "detailEn": "Version v0.79.1-opt19 published on the official repository.",
+    "timestamp": "2026-12-08T04:41:55.000Z",
+    "url": "https://github.com/Oussama268/ShadowOfTheColossus-PC/releases/tag/v0.79.1-opt19"
+  },
+  {
     "id": "evt-rel-bloodborne-pc-supermedo-windows-v1.9.8.9",
     "slug": "bloodborne-pc-supermedo",
     "projectName": "Bloodborne for Windows (Supermedo)",
@@ -682,41 +718,5 @@
     "detailEn": "Version v0.60.6-C3 published on the official repository.",
     "timestamp": "2026-10-27T05:43:36.000Z",
     "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.60.6-C3"
-  },
-  {
-    "id": "evt-rel-sotc-pc-v0.60.6-C2",
-    "slug": "sotc-pc",
-    "projectName": "ShadowOfTheColossus-PC",
-    "type": "new-release",
-    "titlePt": "Nova release v0.60.6-C2 em ShadowOfTheColossus-PC",
-    "titleEn": "New release v0.60.6-C2 for ShadowOfTheColossus-PC",
-    "detailPt": "Versão v0.60.6-C2 publicada no repositório oficial.",
-    "detailEn": "Version v0.60.6-C2 published on the official repository.",
-    "timestamp": "2026-10-26T23:04:42.000Z",
-    "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.60.6-C2"
-  },
-  {
-    "id": "evt-rel-sotc-pc-v0.60.6-C1",
-    "slug": "sotc-pc",
-    "projectName": "ShadowOfTheColossus-PC",
-    "type": "new-release",
-    "titlePt": "Nova release v0.60.6-C1 em ShadowOfTheColossus-PC",
-    "titleEn": "New release v0.60.6-C1 for ShadowOfTheColossus-PC",
-    "detailPt": "Versão v0.60.6-C1 publicada no repositório oficial.",
-    "detailEn": "Version v0.60.6-C1 published on the official repository.",
-    "timestamp": "2026-10-26T19:52:01.000Z",
-    "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.60.6-C1"
-  },
-  {
-    "id": "evt-rel-sotc-pc-oussama268-v0.60.6-opt11",
-    "slug": "sotc-pc-oussama268",
-    "projectName": "ShadowOfTheColossus-PC (Oussama268)",
-    "type": "new-release",
-    "titlePt": "Nova release v0.60.6-opt11 em ShadowOfTheColossus-PC (Oussama268)",
-    "titleEn": "New release v0.60.6-opt11 for ShadowOfTheColossus-PC (Oussama268)",
-    "detailPt": "Versão v0.60.6-opt11 publicada no repositório oficial.",
-    "detailEn": "Version v0.60.6-opt11 published on the official repository.",
-    "timestamp": "2026-10-24T09:42:06.000Z",
-    "url": "https://github.com/Oussama268/ShadowOfTheColossus-PC/releases/tag/v0.60.6-opt11"
   }
 ]
