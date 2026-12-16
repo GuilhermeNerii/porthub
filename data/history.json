@@ -1,5 +1,17 @@
 [
   {
+    "id": "evt-rel-sotc-pc-v0.80.2",
+    "slug": "sotc-pc",
+    "projectName": "ShadowOfTheColossus-PC",
+    "type": "new-release",
+    "titlePt": "Nova release v0.80.2 em ShadowOfTheColossus-PC",
+    "titleEn": "New release v0.80.2 for ShadowOfTheColossus-PC",
+    "detailPt": "Versão v0.80.2 publicada no repositório oficial.",
+    "detailEn": "Version v0.80.2 published on the official repository.",
+    "timestamp": "2026-12-16T12:40:05.000Z",
+    "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.80.2"
+  },
+  {
     "id": "evt-rel-sotc-pc-v0.80.1",
     "slug": "sotc-pc",
     "projectName": "ShadowOfTheColossus-PC",
@@ -706,17 +718,5 @@
     "detailEn": "Version windows-v1.9.6 published on the official repository.",
     "timestamp": "2026-10-29T13:19:06.000Z",
     "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.6"
-  },
-  {
-    "id": "evt-rel-sotc-pc-v0.70",
-    "slug": "sotc-pc",
-    "projectName": "ShadowOfTheColossus-PC",
-    "type": "new-release",
-    "titlePt": "Nova release v0.70 em ShadowOfTheColossus-PC",
-    "titleEn": "New release v0.70 for ShadowOfTheColossus-PC",
-    "detailPt": "Versão v0.70 publicada no repositório oficial.",
-    "detailEn": "Version v0.70 published on the official repository.",
-    "timestamp": "2026-10-29T16:42:41.000Z",
-    "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.70"
   }
 ]
