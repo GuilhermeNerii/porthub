@@ -1,5 +1,17 @@
 [
   {
+    "id": "evt-rel-ship-of-harkinian-9.3.3",
+    "slug": "ship-of-harkinian",
+    "projectName": "Ship of Harkinian",
+    "type": "new-release",
+    "titlePt": "Nova release 9.3.3 em Ship of Harkinian",
+    "titleEn": "New release 9.3.3 for Ship of Harkinian",
+    "detailPt": "Versão 9.3.3 publicada no repositório oficial.",
+    "detailEn": "Version 9.3.3 published on the official repository.",
+    "timestamp": "2026-12-19T22:06:39.000Z",
+    "url": "https://github.com/HarbourMasters/Shipwright/releases/tag/9.3.3"
+  },
+  {
     "id": "evt-stars-bloodborne-pc-supermedo-6k",
     "slug": "bloodborne-pc-supermedo",
     "projectName": "Bloodborne for Windows (Supermedo)",
@@ -706,17 +718,5 @@
     "detailEn": "Version v.0.21.0 published on the official repository.",
     "timestamp": "2026-10-30T13:38:45.000Z",
     "url": "https://github.com/shadps4-emu/shadPS4/releases/tag/v.0.21.0"
-  },
-  {
-    "id": "evt-rel-bloodborne-pc-supermedo-windows-v1.9.7",
-    "slug": "bloodborne-pc-supermedo",
-    "projectName": "Bloodborne for Windows (Supermedo)",
-    "type": "new-release",
-    "titlePt": "Nova release windows-v1.9.7 em Bloodborne for Windows (Supermedo)",
-    "titleEn": "New release windows-v1.9.7 for Bloodborne for Windows (Supermedo)",
-    "detailPt": "Versão windows-v1.9.7 publicada no repositório oficial.",
-    "detailEn": "Version windows-v1.9.7 published on the official repository.",
-    "timestamp": "2026-10-30T20:43:36.000Z",
-    "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.7"
   }
 ]
