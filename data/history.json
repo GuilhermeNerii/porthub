@@ -1,5 +1,17 @@
 [
   {
+    "id": "evt-rel-openmw-openmw-0.52.0",
+    "slug": "openmw",
+    "projectName": "OpenMW",
+    "type": "new-release",
+    "titlePt": "Nova release openmw-0.52.0 em OpenMW",
+    "titleEn": "New release openmw-0.52.0 for OpenMW",
+    "detailPt": "Versão openmw-0.52.0 publicada no repositório oficial.",
+    "detailEn": "Version openmw-0.52.0 published on the official repository.",
+    "timestamp": "2026-12-24T16:59:21.000Z",
+    "url": "https://github.com/OpenMW/openmw/releases/tag/openmw-0.52.0"
+  },
+  {
     "id": "evt-rel-shadps4-v.0.22.0",
     "slug": "shadps4",
     "projectName": "shadPS4 (Emulador Oficial & Base Vulkan)",
@@ -706,17 +718,5 @@
     "detailEn": "Version v0.71 published on the official repository.",
     "timestamp": "2026-11-02T19:50:45.000Z",
     "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.71"
-  },
-  {
-    "id": "evt-stars-bloodborne-pc-supermedo-5k",
-    "slug": "bloodborne-pc-supermedo",
-    "projectName": "Bloodborne for Windows (Supermedo)",
-    "type": "star-milestone",
-    "titlePt": "Bloodborne for Windows (Supermedo) ultrapassou 5.000 estrelas no GitHub",
-    "titleEn": "Bloodborne for Windows (Supermedo) surpassed 5,000 stars on GitHub",
-    "detailPt": "O projeto atingiu 5.005 estrelas.",
-    "detailEn": "The project reached 5,005 stars.",
-    "timestamp": "2026-11-01T13:07:52.419Z",
-    "url": "https://github.com/Supermedo/bloodborne_pc"
   }
 ]
