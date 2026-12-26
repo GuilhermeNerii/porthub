@@ -1,5 +1,17 @@
 [
   {
+    "id": "evt-rel-opengoal-jak-v0.4.3",
+    "slug": "opengoal-jak",
+    "projectName": "OpenGOAL (Jak & Daxter Series)",
+    "type": "new-release",
+    "titlePt": "Nova release v0.4.3 em OpenGOAL (Jak & Daxter Series)",
+    "titleEn": "New release v0.4.3 for OpenGOAL (Jak & Daxter Series)",
+    "detailPt": "Versão v0.4.3 publicada no repositório oficial.",
+    "detailEn": "Version v0.4.3 published on the official repository.",
+    "timestamp": "2026-12-26T19:02:03.000Z",
+    "url": "https://github.com/open-goal/jak-project/releases/tag/v0.4.3"
+  },
+  {
     "id": "evt-rel-opengoal-jak-v0.4.2",
     "slug": "opengoal-jak",
     "projectName": "OpenGOAL (Jak & Daxter Series)",
@@ -706,17 +718,5 @@
     "detailEn": "Version v0.72.1 published on the official repository.",
     "timestamp": "2026-11-04T00:54:19.000Z",
     "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.72.1"
-  },
-  {
-    "id": "evt-rel-sotc-pc-v0.72",
-    "slug": "sotc-pc",
-    "projectName": "ShadowOfTheColossus-PC",
-    "type": "new-release",
-    "titlePt": "Nova release v0.72 em ShadowOfTheColossus-PC",
-    "titleEn": "New release v0.72 for ShadowOfTheColossus-PC",
-    "detailPt": "Versão v0.72 publicada no repositório oficial.",
-    "detailEn": "Version v0.72 published on the official repository.",
-    "timestamp": "2026-11-03T21:48:49.000Z",
-    "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.72"
   }
 ]
