@@ -1,5 +1,17 @@
 [
   {
+    "id": "evt-rel-sotc-pc-v0.81.4",
+    "slug": "sotc-pc",
+    "projectName": "ShadowOfTheColossus-PC",
+    "type": "new-release",
+    "titlePt": "Nova release v0.81.4 em ShadowOfTheColossus-PC",
+    "titleEn": "New release v0.81.4 for ShadowOfTheColossus-PC",
+    "detailPt": "Versão v0.81.4 publicada no repositório oficial.",
+    "detailEn": "Version v0.81.4 published on the official repository.",
+    "timestamp": "2026-12-29T12:38:01.000Z",
+    "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.81.4"
+  },
+  {
     "id": "evt-rel-sotc-pc-v0.81.3",
     "slug": "sotc-pc",
     "projectName": "ShadowOfTheColossus-PC",
@@ -706,17 +718,5 @@
     "detailEn": "Version windows-v1.9.8.1 published on the official repository.",
     "timestamp": "2026-11-06T23:04:22.000Z",
     "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.8.1"
-  },
-  {
-    "id": "evt-rel-sotc-pc-oussama268-v0.72.1-opt13",
-    "slug": "sotc-pc-oussama268",
-    "projectName": "ShadowOfTheColossus-PC (Oussama268)",
-    "type": "new-release",
-    "titlePt": "Nova release v0.72.1-opt13 em ShadowOfTheColossus-PC (Oussama268)",
-    "titleEn": "New release v0.72.1-opt13 for ShadowOfTheColossus-PC (Oussama268)",
-    "detailPt": "Versão v0.72.1-opt13 publicada no repositório oficial.",
-    "detailEn": "Version v0.72.1-opt13 published on the official repository.",
-    "timestamp": "2026-11-06T13:46:01.000Z",
-    "url": "https://github.com/Oussama268/ShadowOfTheColossus-PC/releases/tag/v0.72.1-opt13"
   }
 ]
