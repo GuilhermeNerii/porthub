@@ -1,5 +1,17 @@
 [
   {
+    "id": "evt-rel-sotc-pc-v0.81.6",
+    "slug": "sotc-pc",
+    "projectName": "ShadowOfTheColossus-PC",
+    "type": "new-release",
+    "titlePt": "Nova release v0.81.6 em ShadowOfTheColossus-PC",
+    "titleEn": "New release v0.81.6 for ShadowOfTheColossus-PC",
+    "detailPt": "Versão v0.81.6 publicada no repositório oficial.",
+    "detailEn": "Version v0.81.6 published on the official repository.",
+    "timestamp": "2026-12-30T01:44:02.000Z",
+    "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.81.6"
+  },
+  {
     "id": "evt-rel-sotc-pc-v0.81.5",
     "slug": "sotc-pc",
     "projectName": "ShadowOfTheColossus-PC",
@@ -706,17 +718,5 @@
     "detailEn": "Version windows-v1.9.8.2 published on the official repository.",
     "timestamp": "2026-11-07T16:30:37.000Z",
     "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.8.2"
-  },
-  {
-    "id": "evt-rel-gow3-pc-windows-v3.1.0",
-    "slug": "gow3-pc",
-    "projectName": "God of War III Remastered for PC",
-    "type": "new-release",
-    "titlePt": "Nova release windows-v3.1.0 em God of War III Remastered for PC",
-    "titleEn": "New release windows-v3.1.0 for God of War III Remastered for PC",
-    "detailPt": "Versão windows-v3.1.0 publicada no repositório oficial.",
-    "detailEn": "Version windows-v3.1.0 published on the official repository.",
-    "timestamp": "2026-11-07T18:21:45.000Z",
-    "url": "https://github.com/FelipePrado0/SpartanPort/releases/tag/windows-v3.1.0"
   }
 ]
