@@ -1,5 +1,17 @@
 [
   {
+    "id": "evt-rel-bloodborne-pc-supermedo-windows-v1.9.10",
+    "slug": "bloodborne-pc-supermedo",
+    "projectName": "Bloodborne for Windows (Supermedo)",
+    "type": "new-release",
+    "titlePt": "Nova release windows-v1.9.10 em Bloodborne for Windows (Supermedo)",
+    "titleEn": "New release windows-v1.9.10 for Bloodborne for Windows (Supermedo)",
+    "detailPt": "Versão windows-v1.9.10 publicada no repositório oficial.",
+    "detailEn": "Version windows-v1.9.10 published on the official repository.",
+    "timestamp": "2026-12-31T21:47:08.000Z",
+    "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.10"
+  },
+  {
     "id": "evt-rel-shadps4-v.0.22.5",
     "slug": "shadps4",
     "projectName": "shadPS4 (Emulador Oficial & Base Vulkan)",
@@ -706,17 +718,5 @@
     "detailEn": "Version windows-v1.9.8.4 published on the official repository.",
     "timestamp": "2026-11-08T10:47:34.000Z",
     "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.8.4"
-  },
-  {
-    "id": "evt-rel-bloodborne-pc-supermedo-windows-v1.9.8.3",
-    "slug": "bloodborne-pc-supermedo",
-    "projectName": "Bloodborne for Windows (Supermedo)",
-    "type": "new-release",
-    "titlePt": "Nova release windows-v1.9.8.3 em Bloodborne for Windows (Supermedo)",
-    "titleEn": "New release windows-v1.9.8.3 for Bloodborne for Windows (Supermedo)",
-    "detailPt": "Versão windows-v1.9.8.3 publicada no repositório oficial.",
-    "detailEn": "Version windows-v1.9.8.3 published on the official repository.",
-    "timestamp": "2026-11-08T02:25:05.000Z",
-    "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.8.3"
   }
 ]
