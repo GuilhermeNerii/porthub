@@ -1,5 +1,17 @@
 [
   {
+    "id": "evt-rel-bloodborne-pc-supermedo-windows-v1.9.12",
+    "slug": "bloodborne-pc-supermedo",
+    "projectName": "Bloodborne for Windows (Supermedo)",
+    "type": "new-release",
+    "titlePt": "Nova release windows-v1.9.12 em Bloodborne for Windows (Supermedo)",
+    "titleEn": "New release windows-v1.9.12 for Bloodborne for Windows (Supermedo)",
+    "detailPt": "Versão windows-v1.9.12 publicada no repositório oficial.",
+    "detailEn": "Version windows-v1.9.12 published on the official repository.",
+    "timestamp": "2027-01-02T11:41:12.000Z",
+    "url": "https://github.com/Supermedo/bloodborne_pc/releases/tag/windows-v1.9.12"
+  },
+  {
     "id": "evt-rel-bloodborne-pc-supermedo-windows-v1.9.11",
     "slug": "bloodborne-pc-supermedo",
     "projectName": "Bloodborne for Windows (Supermedo)",
@@ -706,17 +718,5 @@
     "detailEn": "Version v0.74.1 published on the official repository.",
     "timestamp": "2026-11-10T22:41:19.000Z",
     "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.74.1"
-  },
-  {
-    "id": "evt-rel-sotc-pc-v0.74",
-    "slug": "sotc-pc",
-    "projectName": "ShadowOfTheColossus-PC",
-    "type": "new-release",
-    "titlePt": "Nova release v0.74 em ShadowOfTheColossus-PC",
-    "titleEn": "New release v0.74 for ShadowOfTheColossus-PC",
-    "detailPt": "Versão v0.74 publicada no repositório oficial.",
-    "detailEn": "Version v0.74 published on the official repository.",
-    "timestamp": "2026-11-10T03:35:36.000Z",
-    "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.74"
   }
 ]
